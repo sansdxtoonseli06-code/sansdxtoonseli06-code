@@ -53,6 +53,8 @@
   <img src="https://streak-stats.demolab.com?user=sansdxtoonseli06-code&hide_border=true&background=30,0B1437,1E3A8A,2563EB&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=BFDBFE&sideLabels=BFDBFE&dates=BFDBFE&locale=es" alt="Racha de contribuciones" height="170">
 </p>
 
+  <td align="center"></td>
+
 <!-- ═══════════════ PIE ═══════════════ -->
 <p align="center">
   <img src="./assets/footer.svg" alt="Gracias por ver OWO!" width="100%">
