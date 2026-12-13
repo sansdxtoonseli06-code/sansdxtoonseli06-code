@@ -8,8 +8,8 @@
 
 <p align="center">
   Estudiante de <b>informática</b><br>
-  Practicando con <b>Python, JavaScript, HTML y CSS</b><br>
-  Entre <b>Arch Linux</b> y <b>Windows</b>
+  Practicando con <b>Programacion,Sistemas Operativos y Redes</b><br>
+  Usuario de <b>Arch Linux</b> y <b>Windows</b>
 </p>
 
 <p align="center">✦ · ✧ · ✦</p>
