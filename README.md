@@ -53,7 +53,7 @@
   <img src="https://streak-stats.demolab.com?user=sansdxtoonseli06-code&hide_border=true&background=30,0B1437,1E3A8A,2563EB&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=BFDBFE&sideLabels=BFDBFE&dates=BFDBFE&locale=es" alt="Racha de contribuciones" height="170">
 </p>
 
-<img width="1500" height="1000" alt="b65b1186-69e6-4ded-95d7-f1c2b146ce11" src="https://github.com/user-attachments/assets/d3806be9-ed9a-41ac-8ac7-9d2602d08b93" />
+<img width="500" height="500" alt="b65b1186-69e6-4ded-95d7-f1c2b146ce11" src="https://github.com/user-attachments/assets/d3806be9-ed9a-41ac-8ac7-9d2602d08b93" />
 
 
 <!-- ═══════════════ PIE ═══════════════ -->
