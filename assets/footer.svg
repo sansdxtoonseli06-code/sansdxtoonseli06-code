@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="Gracias por ver OWO!">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1437"/>
+      <stop offset="0.55" stop-color="#1E3A8A"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <path id="spark" d="M0-10C1-3 3-1 10 0C3 1 1 3 0 10C-1 3-3 1-10 0C-3-1-1-3 0-10Z"/>
+  </defs>
+  <style>
+    .s { animation: twinkle 3s ease-in-out infinite; }
+    .b { animation-delay: 1s; }
+    .c { animation-delay: 2s; }
+    @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .2; } }
+    text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; }
+  </style>
+  <rect width="1200" height="140" rx="18" fill="url(#sky)"/>
+  <g fill="#FFFFFF">
+    <circle class="s" cx="50" cy="35" r="2"/><circle class="s b" cx="130" cy="105" r="1.5"/><circle class="s c" cx="230" cy="45" r="1"/>
+    <circle class="s b" cx="320" cy="115" r="1.5"/><circle class="s" cx="420" cy="28" r="1"/><circle class="s c" cx="520" cy="118" r="1"/>
+    <circle class="s" cx="690" cy="24" r="1.5"/><circle class="s b" cx="780" cy="110" r="2"/><circle class="s c" cx="880" cy="40" r="1"/>
+    <circle class="s" cx="970" cy="115" r="1.5"/><circle class="s b" cx="1070" cy="30" r="1.5"/><circle class="s c" cx="1160" cy="95" r="1"/>
+    <g transform="translate(180 75) scale(.8)"><use href="#spark" class="s c"/></g>
+    <g transform="translate(345 60) scale(.5)"><use href="#spark" class="s"/></g>
+    <g transform="translate(855 85) scale(.6)"><use href="#spark" class="s b"/></g>
+    <g transform="translate(1030 75)"><use href="#spark" class="s"/></g>
+  </g>
+  <text x="600" y="78" font-size="26" font-weight="300" fill="#FFFFFF" letter-spacing="3">✦ Gracias por ver OWO! ✦</text>
+</svg>
