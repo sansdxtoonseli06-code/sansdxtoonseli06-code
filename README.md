@@ -52,7 +52,7 @@
   <img src="https://github-readme-stats.vercel.app/api?username=sansdxtoonseli06-code&show_icons=true&hide_border=true&bg_color=30,0B1437,1E3A8A,2563EB&title_color=FFFFFF&text_color=BFDBFE&icon_color=FFFFFF&locale=es&custom_title=Estad%C3%ADsticas%20de%20Eli" alt="Estadísticas de GitHub" height="170">
   <img src="https://streak-stats.demolab.com?user=sansdxtoonseli06-code&hide_border=true&background=30,0B1437,1E3A8A,2563EB&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=BFDBFE&sideLabels=BFDBFE&dates=BFDBFE&locale=es" alt="Racha de contribuciones" height="170">
 
-<img src="assets/image.svg" width="200">
+<img src="assets/image.svg" width="300">
 
 <!-- ═══════════════ PIE ═══════════════ -->
 <p align="center">
