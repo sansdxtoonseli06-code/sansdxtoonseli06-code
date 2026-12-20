@@ -2,7 +2,7 @@
 <p align="center">
   <img src="./assets/header.svg" alt="Hola, soy Eli" width="100%">
 </p>
-
+https://readme-typing-svg.demolab.com/demo/?font=&size=30&color=4C92F7&background=FFFFFF00&vCenter=true&multiline=true&lines=Sysadmin+-+Cybersecurity+
 <!-- ═══════════════ SOBRE MÍ ═══════════════ -->
 <h3 align="center">🌌 Sobre mí</h3>
 
