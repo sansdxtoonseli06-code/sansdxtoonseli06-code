@@ -5,7 +5,9 @@
 
 <!-- ═══════════════ SOBRE MÍ ═══════════════ -->
 <p align="center">
- <a> <img src=[![Typing SVG](https://readme-typing-svg.demolab.com?font=&size=30&letterSpacing=&pause=1000&color=4C92F7&background=FFFFFF00&vCenter=true&multiline=true&width=435&lines=Sysadmin+-+Cybersecurity+)](https://git.io/typing-svg)>
+<a> 
+<img src=(https://readme-typing-svg.demolab.com?font=&size=30&letterSpacing=&pause=1000&color=4C92F7&background=FFFFFF00&vCenter=true&multiline=true&width=435&lines=Sysadmin+-+Cybersecurity+)>
+  
  </a>
  </p>
 
